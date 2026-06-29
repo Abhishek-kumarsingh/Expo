@@ -44,7 +44,7 @@
     "react-native-vector-icons": "^9.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.23.0",
+    "@babel/core": "^7.29.6",
     "@babel/runtime": "^7.23.0",
     "babel-jest": "^29.7.0",
     "babel-preset-expo": "~13.0.0",
